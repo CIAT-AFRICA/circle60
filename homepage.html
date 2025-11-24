@@ -1,0 +1,1452 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- ================== Meta & SEO ================== -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <!-- Theme color set to primary brand color -->
+  <meta name="theme-color" content="#D8B19A" />
+  <meta name="description"
+    content="Circle60 — A lifestyle & wellness community for elders. Storytelling, connection, care and events to empower older adults across Africa." />
+  <meta name="keywords"
+    content="Circle60, elders community, senior wellness, elder care, storytelling for elders, community for elders, WhatsApp community" />
+  <meta name="author" content="Circle60" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://your-website.com/" />
+
+  <title>Circle60 — Connect, Care, Celebrate | Lifestyle & Wellness for Elders</title>
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="Circle60" />
+  <meta property="og:title" content="Circle60 — Lifestyle & Wellness for Elders" />
+  <meta property="og:description"
+    content="Join Circle60 — a growing elder-centered community for connection, storytelling, events and wellbeing." />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=Circle60+Community" />
+  <meta property="og:url" content="https://your-website.com" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Circle60 — Lifestyle & Wellness for Elders" />
+  <meta name="twitter:description"
+    content="Circle60 connects elders for storytelling, wellbeing and community-led events across local neighborhoods and online." />
+  <meta name="twitter:image" content="https://via.placeholder.com/1200x630.png?text=Circle60+Community" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- ========== Palette: Circle60 (applied via CSS variables) ========== -->
+  <style>
+    :root {
+      /* Primary */
+      --brand-primary: #D8B19A;
+      /* Warm Nude */
+      --brand-dark: #4B2E18;
+      /* Deep Brown */
+      /* Secondary / Backgrounds */
+      --bg-soft-beige: #F5E7D3;
+      /* Beige */
+      --accent-beige: #EEDCC4;
+      /* Light Beige */
+      --rose-nude: #E6C7B8;
+      /* Rose Nude */
+      /* Neutrals & text */
+      --text-heading: #2A1B10;
+      /* Very Dark Brown */
+      --text-body: #5B4738;
+      /* Dark Taupe */
+      --bg-light: #FAF7F3;
+      /* Off-White */
+      /* Accent */
+      --accent-gold: #C9A875;
+      /* Soft Gold */
+      --sage: #C9D1C8;
+      /* Sage Green */
+      /* layout */
+      --max-width: 1200px;
+      --ui-radius: 14px;
+      --focus-outline: 4px;
+    }
+
+    /* Larger base font for senior readability */
+    html {
+      font-size: 18px;
+    }
+
+    @media (max-width: 640px) {
+      html {
+        font-size: 16px;
+      }
+    }
+
+    /* Base page colors and typography */
+    body {
+      background-color: var(--bg-light);
+      color: var(--text-body);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      line-height: 1.6;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    /* Helper color classes (used to preserve your markup) */
+    .text-brand-dark {
+      color: var(--brand-dark) !important;
+    }
+
+    .text-heading {
+      color: var(--text-heading) !important;
+    }
+
+    .text-body {
+      color: var(--text-body) !important;
+    }
+
+    .bg-primary {
+      background-color: var(--brand-primary) !important;
+    }
+
+    .bg-beige {
+      background-color: var(--bg-soft-beige) !important;
+    }
+
+    .bg-accent-beige {
+      background-color: var(--accent-beige) !important;
+    }
+
+    .bg-rose {
+      background-color: var(--rose-nude) !important;
+    }
+
+    .bg-sage {
+      background-color: var(--sage) !important;
+    }
+
+    /* Buttons */
+    .btn-primary {
+      background: var(--brand-primary);
+      color: var(--brand-dark);
+      border: 1px solid rgba(0, 0, 0, 0.04);
+    }
+
+    .btn-primary:hover {
+      background: color-mix(in srgb, var(--brand-primary) 85%, black 15%);
+    }
+
+    .btn-secondary {
+      background: var(--brand-dark);
+      color: var(--bg-light);
+    }
+
+    .btn-secondary:hover {
+      opacity: 0.95;
+    }
+
+    /* Links and highlights */
+    .link-highlight {
+      color: var(--accent-gold);
+    }
+
+    .muted {
+      color: rgba(0, 0, 0, 0.48);
+    }
+
+    /* accessible focus ring */
+    .focus-ring:focus {
+      outline: none;
+      box-shadow: 0 0 0 var(--focus-outline) rgba(201, 168, 117, 0.14), 0 0 0 1px rgba(75, 46, 24, 0.18);
+      border-radius: 8px;
+    }
+
+    /* rounded cards and gentle shadows for senior-friendly UI */
+    .card {
+      border-radius: var(--ui-radius);
+      box-shadow: 0 8px 22px rgba(2, 6, 23, 0.06);
+      background: white;
+    }
+
+    /* Sticky header compact state */
+    header.compact {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(2, 6, 23, 0.08);
+    }
+
+    /* hero video */
+    .hero-video {
+      opacity: 0.65;
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Enhanced responsive images and videos */
+    img.responsive,
+    .responsive-media {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      border-radius: 12px;
+      max-width: 100%;
+    }
+
+    /* Ensure all images are responsive by default */
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Video responsive container */
+    .video-container {
+      position: relative;
+      width: 100%;
+      height: 0;
+      padding-bottom: 56.25%;
+      /* 16:9 aspect ratio */
+      overflow: hidden;
+    }
+
+    .video-container video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* form message */
+    .sr-only {
+      position: absolute;
+      left: -10000px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
+    /* layout helpers */
+    .max-w-site {
+      max-width: var(--max-width);
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* subtle section backgrounds when desired */
+    .section-beige {
+      background: var(--bg-soft-beige);
+    }
+
+    .section-accent-beige {
+      background: var(--accent-beige);
+    }
+
+    .section-rose {
+      background: var(--rose-nude);
+    }
+
+    /* override some Tailwind default color utility misuse in markup */
+    .text-green-700 {
+      color: var(--brand-dark) !important;
+    }
+
+    .text-green-900 {
+      color: var(--brand-dark) !important;
+    }
+
+    .bg-green-600 {
+      background: var(--brand-dark) !important;
+      color: var(--bg-light) !important;
+    }
+
+    /* ensure toast container sits above elements */
+    #toast-container {
+      z-index: 60;
+    }
+
+    /* Enhanced mobile responsiveness */
+    @media (max-width: 768px) {
+
+      /* Mobile navbar improvements */
+      .max-w-site {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+
+      /* Logo text responsive sizing */
+      .logo-text {
+        font-size: 1.25rem !important;
+      }
+
+      .logo-subtext {
+        font-size: 0.75rem !important;
+      }
+
+      /* Mobile nav full width and better spacing */
+      #mobile-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Hero video mobile handling */
+      .hero-video {
+        display: none !important;
+      }
+
+      #hero {
+        background-image: url('https://via.placeholder.com/800x600.png?text=Circle60+Community');
+        background-size: cover;
+        background-position: center;
+        min-height: 60vh;
+      }
+
+      /* Hero content mobile spacing */
+      #hero .relative {
+        padding: 2rem 1rem;
+      }
+
+      /* Gallery grid mobile responsive */
+      .gallery-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1rem !important;
+      }
+
+      /* Form mobile improvements */
+      .form-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+
+    @media (max-width: 640px) {
+
+      /* Extra small screens */
+      .hero-video {
+        display: none;
+      }
+
+      #hero {
+        background-image: url('https://via.placeholder.com/800x600.png?text=Circle60+Community');
+        background-size: cover;
+        background-position: center;
+        min-height: 50vh;
+      }
+
+      /* Smaller text on very small screens */
+      .logo-text {
+        font-size: 1.1rem !important;
+      }
+
+      .logo-subtext {
+        display: none;
+      }
+    }
+
+    /* larger rounded corners for cards on large screens */
+    @media (min-width: 1024px) {
+      .card {
+        border-radius: calc(var(--ui-radius) + 6px);
+      }
+    }
+
+    /* improved readable headings */
+    h1,
+    h2,
+    h3,
+    h4 {
+      color: var(--text-heading);
+      font-family: "Georgia", serif;
+    }
+
+    /* ensure footer contrast */
+    footer {
+      color: var(--bg-light);
+      background: linear-gradient(180deg, var(--brand-dark), #3b2a1d);
+    }
+
+    /* utility for subtle borders */
+    .subtle-border {
+      border: 1px solid rgba(75, 46, 24, 0.06);
+    }
+  </style>
+
+  <!-- ========== Advanced JSON-LD: Organization + LocalBusiness ========== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://your-website.com/#org",
+        "name": "Circle60",
+        "url": "https://your-website.com",
+        "logo": "https://your-website.com/logo.jpg",
+        "sameAs": [],
+        "description": "Circle60 provides community, care and connection for elders — storytelling, social circles, wellness and local events.",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "email": "contactcircle60@gmail.com",
+            "availableLanguage": ["English"]
+          }
+        ]
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://your-website.com/#local",
+        "name": "Circle60",
+        "image": "https://via.placeholder.com/1200x630.png?text=Circle60",
+        "priceRange": "Free",
+        "telephone": "+2348012345678",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Lekki Marwa",
+          "addressLocality": "Lagos",
+          "addressRegion": "Lagos State",
+          "postalCode": "",
+          "addressCountry": "NG"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 6.465422,
+          "longitude": 3.406448
+        },
+        "url": "https://your-website.com",
+        "sameAs": []
+      }
+    ]
+  }
+  </script>
+
+  <!-- small inline CSS adjustments for readability and image/video responsiveness -->
+  <style>
+    /* make embedded video element behave consistently across browsers */
+    video {
+      display: block;
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    /* ensure poster as fallback is crisp on mobile */
+    #hero {
+      background-color: var(--bg-soft-beige);
+    }
+
+    /* ensure header is visually subtle and bright on brand backgrounds */
+    header {
+      background: rgba(250, 247, 243, 0.98);
+    }
+
+    /* improved focus visible for keyboard users */
+    a:focus,
+    button:focus,
+    input:focus,
+    textarea:focus {
+      outline: none;
+      box-shadow: 0 0 0 4px rgba(201, 168, 117, 0.12);
+      transform: translateZ(0);
+    }
+
+    /* small helper for icon color */
+    .icon-fill-dark {
+      fill: var(--brand-dark);
+    }
+  </style>
+
+</head>
+
+<body class="antialiased leading-relaxed">
+
+  <!-- Skip link for keyboard users -->
+  <a id="skip-link" href="#hero"
+    class="sr-only focus:not-sr-only fixed left-4 top-4 bg-white text-brand-dark px-3 py-2 rounded-md subtle-border z-60">Skip
+    to main content</a>
+
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <header id="site-header" class="fixed w-full z-50 bg-white/95 backdrop-blur-md subtle-border">
+    <div class="max-w-site mx-auto flex items-center justify-between px-4 sm:px-6 py-3 md:py-4">
+      <!-- logo & name -->
+      <a href="#hero" class="flex items-center gap-2 sm:gap-3 focus-ring" aria-label="Circle60 home link">
+        <img src="logo.jpg" alt="Circle60 logo" width="54" height="54"
+          class="h-10 w-10 sm:h-12 sm:w-12 object-cover rounded-full flex-shrink-0" />
+        <div class="min-w-0">
+          <span class="block logo-text text-xl sm:text-2xl font-semibold text-brand-dark truncate">Circle60</span>
+          <span class="block logo-subtext text-xs muted -mt-1 hidden sm:block">A lifestyle & wellness platform for the
+            golden generation.</span>
+        </div>
+      </a>
+
+      <!-- desktop nav -->
+      <nav id="desktop-nav" class="hidden md:flex gap-8 items-center text-base text-body">
+        <a href="#hero" class="hover:underline focus-ring text-brand-dark" aria-label="Navigate to Home">Home</a>
+        <a href="#about" class="hover:underline focus-ring text-brand-dark" aria-label="Navigate to About">About</a>
+        <a href="#register" class="hover:underline focus-ring text-brand-dark" aria-label="Navigate to Join">Join</a>
+        <a href="#gallery" class="hover:underline focus-ring text-brand-dark"
+          aria-label="Navigate to Gallery">Gallery</a>
+      </nav>
+
+      <!-- actions -->
+      <div class="flex items-center gap-3">
+        <a href="#register"
+          class="hidden md:inline-block btn-primary px-4 py-2 rounded-md font-semibold shadow-sm focus-ring"
+          rel="noopener">Join Now</a>
+
+        <!-- mobile hamburger -->
+        <button id="mobile-toggle" aria-expanded="false" aria-controls="mobile-nav"
+          class="md:hidden p-2 rounded-md focus-ring bg-white border border-gray-200">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden>
+            <path d="M3 6h18M3 12h18M3 18h18" stroke="#4B2E18" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- mobile nav -->
+    <div id="mobile-nav" class="md:hidden hidden border-t border-gray-100 bg-white/98 backdrop-blur-md">
+      <div class="px-4 py-6 flex flex-col gap-4">
+        <a href="#hero"
+          class="text-lg text-brand-dark px-4 py-3 rounded-lg focus-ring hover:bg-gray-50 transition-colors">Home</a>
+        <a href="#about"
+          class="text-lg text-brand-dark px-4 py-3 rounded-lg focus-ring hover:bg-gray-50 transition-colors">About</a>
+        <a href="#register"
+          class="text-lg text-brand-dark px-4 py-3 rounded-lg focus-ring hover:bg-gray-50 transition-colors">Join</a>
+        <a href="#gallery"
+          class="text-lg text-brand-dark px-4 py-3 rounded-lg focus-ring hover:bg-gray-50 transition-colors">Gallery</a>
+        <div class="pt-2 border-t border-gray-100">
+          <a href="#register" class="block text-center btn-secondary py-3 px-4 rounded-lg font-semibold focus-ring">Join
+            Now</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- spacer for fixed header -->
+  <div class="h-20 md:h-24" aria-hidden></div>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="relative h-[70vh] md:h-[85vh] flex items-center justify-center text-center overflow-hidden">
+    <!-- background video for medium+ screens; fallback image for small screens -->
+    <video id="hero-video" class="absolute inset-0 w-full h-full hero-video" autoplay muted loop playsinline
+      poster="https://via.placeholder.com/1600x900.png?text=Circle60+Community" preload="metadata" aria-hidden="true">
+      <source src="hhh.mp4" type="video/mp4" />
+      <!-- If browser doesn't support video, poster image will show -->
+    </video>
+
+    <!-- overlay for readability -->
+    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+
+
+    <!-- hero content -->
+    <div class="relative z-10 px-6 max-w-[980px] mx-auto text-white">
+      <h1
+        class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight drop-shadow-lg inline-block px-4 py-2 rounded-lg"
+        style="background-color: #D8B19A; color: #4B2E18; box-shadow: 2px 2px 6px rgba(0,0,0,0.2);">
+        Welcome to <span class="text-brand-dark">Circle60</span>
+      </h1>
+      <p class="mt-4 text-lg sm:text-xl md:text-2xl max-w-3xl mx-auto">
+        Circle60 is a growing lifestyle and wellness community for elders, <strong>designed to honor their
+          legacy</strong> and empower their wellbeing through storytelling, connection, and care.
+      </p>
+
+      <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center items-center">
+        <a href="#register" class="btn-primary px-6 py-3 rounded-lg text-lg font-semibold shadow focus-ring"
+          role="button">Join the WhatsApp Group</a>
+        <a href="#about" class="px-6 py-3 rounded-lg btn-secondary border border-transparent focus-ring">Learn More</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="py-14 md:py-20 px-6 max-w-site mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      <div class="space-y-4">
+        <h2 class="text-2xl md:text-3xl font-bold text-heading">What is Circle60?</h2>
+        <p class="text-lg text-body">Circle60 is a friendly community built for elders aged 50+. We focus on creating
+          safe, welcoming spaces where members can share stories, join interest circles, and attend events — all with a
+          simple, easy-to-use experience.</p>
+        <ul class="mt-4 grid gap-3">
+          <li class="flex gap-3 items-start">
+            <span class="inline-block px-2 py-1 bg-beige text-brand-dark rounded-md font-semibold">✔</span>
+            <div><strong class="text-brand-dark">Our Vision</strong> is to redefine elder care and build Africa’s first
+              elder-centered community experience where the elderly are celebrated, supported & empowered.</div>
+          </li>
+          <li class="flex gap-3 items-start">
+            <span class="inline-block px-2 py-1 bg-beige text-brand-dark rounded-md font-semibold">✔</span>
+            <div><strong class="text-brand-dark">Our Mission</strong> is to provide holistic support for elders through
+              community, care, wellness, partnerships and innovative programs — ensuring no elder feels isolated.</div>
+          </li>
+          <li class="flex gap-3 items-start">
+            <span class="inline-block px-2 py-1 bg-beige text-brand-dark rounded-md font-semibold">✔</span>
+            <div><strong class="text-brand-dark">Safety first</strong> — moderated circles, privacy respect, family
+              connect option.</div>
+          </li>
+          <li class="flex gap-3 items-start">
+            <span class="inline-block px-2 py-1 bg-beige text-brand-dark rounded-md font-semibold">✔</span>
+            <div><strong class="text-brand-dark">Simple to use</strong> — large text, voice-first features, minimal
+              steps.</div>
+          </li>
+          <li class="flex gap-3 items-start">
+            <span class="inline-block px-2 py-1 bg-beige text-brand-dark rounded-md font-semibold">✔</span>
+            <div><strong class="text-brand-dark">Local & welcoming</strong> — meet neighbors, share memories, attend
+              events.</div>
+          </li>
+        </ul>
+
+        <div class="mt-6 flex gap-3">
+          <a href="#register" class="btn-primary px-4 py-2 rounded-md font-semibold shadow focus-ring">Join Now</a>
+          <a href="#gallery" class="px-4 py-2 rounded-md border border-gray-200 focus-ring text-brand-dark">View
+            Gallery</a>
+        </div>
+      </div>
+
+      <div class="w-full">
+        <img src="banner.jpg" alt="Seniors sitting together and laughing"
+          class="responsive card object-cover w-full h-[280px] sm:h-[360px]" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES / BENEFITS ========== -->
+  <section class="py-12 px-6 section-beige">
+    <div class="max-w-site mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+      <article class="card p-6">
+        <h3 class="text-xl font-semibold text-brand-dark mb-2">Voice-first Messaging</h3>
+        <p class="text-body">Send and receive voice notes with large tap targets. Useful for members who prefer speaking
+          to typing. Voice-first features reduce barrier to entry.</p>
+      </article>
+
+      <article class="card p-6">
+        <h3 class="text-xl font-semibold text-brand-dark mb-2">Circles & Interest Groups</h3>
+        <p class="text-body">Join small, moderated circles focused on faith, gardening, music, travel memories and more.
+          Circles foster deeper connections in a safer setting.</p>
+      </article>
+
+      <article class="card p-6">
+        <h3 class="text-xl font-semibold text-brand-dark mb-2">Events & Meetups</h3>
+        <p class="text-body">Local and virtual meetups: storytelling nights, music hours, and health talks with guest
+          speakers. Events are kept small and accessible.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== REGISTRATION ========== -->
+  <section id="register" class="py-14 px-4">
+    <div class="max-w-[820px] mx-auto relative">
+      <h2 class="text-2xl md:text-3xl font-bold text-heading mb-3">Join the Circle60 WhatsApp Community</h2>
+      <p class="text-body mb-6">Fill in your details below and we'll add you to the community. After submitting, you'll
+        be redirected to the WhatsApp group to introduce yourself.</p>
+
+      <form id="circleForm" class="bg-white p-6 md:p-8 rounded-2xl card" method="POST" aria-labelledby="join-heading"
+        novalidate>
+        <div class="form-grid grid grid-cols-1 md:grid-cols-2 gap-4">
+          <label class="block">
+            <span class="text-sm font-medium text-body">Full Name</span>
+            <input name="name" type="text" required
+              class="mt-2 block w-full rounded-md border-gray-300 px-3 py-3 text-base focus:ring-2 focus:ring-[color:var(--accent-gold)] focus:outline-none"
+              placeholder="Kwame Nkrumah" aria-required="true" />
+          </label>
+
+          <label class="block">
+            <span class="text-sm font-medium text-body">Age</span>
+            <input name="age" type="number" min="50" max="90" required
+              class="mt-2 block w-full rounded-md border-gray-300 px-3 py-3 text-base focus:ring-2 focus:ring-[color:var(--accent-gold)] focus:outline-none"
+              placeholder="e.g., 65" aria-required="true" />
+          </label>
+        </div>
+
+        <div class="form-grid grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+          <label class="block">
+            <span class="text-sm font-medium text-body">Location (City)</span>
+            <input name="location" type="text" required
+              class="mt-2 block w-full rounded-md border-gray-300 px-3 py-3 text-base focus:ring-2 focus:ring-[color:var(--accent-gold)] focus:outline-none"
+              placeholder="Lagos, Accra, etc." aria-required="true" />
+          </label>
+
+          <label class="block">
+            <span class="text-sm font-medium text-body">Phone Number</span>
+            <input name="phone" type="tel" required
+              class="mt-2 block w-full rounded-md border-gray-300 px-3 py-3 text-base focus:ring-2 focus:ring-[color:var(--accent-gold)] focus:outline-none"
+              placeholder="+234 801 000 0000" aria-required="true" />
+          </label>
+        </div>
+
+        <div class="mt-6">
+          <button id="submit-btn" type="submit"
+            class="btn-primary w-full rounded-lg py-3 text-lg font-semibold focus-ring" aria-live="polite">Register &
+            Join WhatsApp</button>
+
+          <p id="formMessage" class="hidden mt-4 text-brand-dark font-semibold" role="status" aria-live="polite">Thank
+            you! Redirecting you to WhatsApp...</p>
+        </div>
+
+        <noscript class="mt-3 text-sm muted">JavaScript is required to submit this form directly. With JavaScript
+          disabled, please email <a href="mailto:info@circle360.com"
+            class="link-highlight underline">info@circle360.com</a> with your details.</noscript>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section id="gallery" class="py-12 px-6 max-w-site mx-auto">
+    <h3 class="text-2xl font-bold text-heading mb-6">Gallery — Moments & Memories</h3>
+    <div class="gallery-grid grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
+      <img loading="lazy" class="rounded-lg object-cover h-40 sm:h-48 w-full card responsive" src="elder.jpg"
+        alt="Members sharing stories" />
+      <img loading="lazy" class="rounded-lg object-cover h-40 sm:h-48 w-full card responsive" src="banner.jpg"
+        alt="Group outing photo" />
+      <img loading="lazy" class="rounded-lg object-cover h-40 sm:h-48 w-full card responsive" src="mum.jpg"
+        alt="Storytelling session" />
+      <img loading="lazy" class="rounded-lg object-cover h-40 sm:h-48 w-full card responsive" src="elder.jpg"
+        alt="Music and laughter" />
+      <img loading="lazy" class="rounded-lg object-cover h-40 sm:h-48 w-full card responsive" src="mum.jpg"
+        alt="Tea and conversation" />
+      <img loading="lazy" class="rounded-lg object-cover h-40 sm:h-48 w-full card responsive" src="banner.jpg"
+        alt="Outdoor meetup" />
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="py-12 px-6 section-accent-beige">
+    <div class="max-w-[900px] mx-auto">
+      <h3 class="text-2xl font-bold text-heading mb-6">What our members say</h3>
+
+      <div class="space-y-6">
+        <blockquote class="card p-6">
+          <p class="text-body">"Joining Circle60 made me feel connected again. The voice notes are a blessing — I can
+            call out a message and someone always replies."</p>
+          <cite class="block mt-3 text-sm muted">— Margaret, 68</cite>
+        </blockquote>
+
+        <blockquote class="card p-6">
+          <p class="text-body">"I reconnected with an old school friend here. We share memories every week — it's
+            heartwarming."</p>
+          <cite class="block mt-3 text-sm muted">— Paul, 72</cite>
+        </blockquote>
+
+        <blockquote class="card p-6">
+          <p class="text-body">"The meetups are gentle and welcoming. Great way to stay socially active."</p>
+          <cite class="block mt-3 text-sm muted">— Amina, 61</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="py-12 px-6 max-w-[1000px] mx-auto">
+    <h3 class="text-2xl font-bold text-heading mb-6">Frequently Asked Questions</h3>
+    <dl class="space-y-4 text-body">
+      <div>
+        <dt class="font-semibold">Is Circle60 free?</dt>
+        <dd class="mt-1">Yes — joining the WhatsApp community and participating in most groups are free.</dd>
+      </div>
+
+      <div>
+        <dt class="font-semibold">Can my family join or monitor?</dt>
+        <dd class="mt-1">There is an optional family-connect feature for relatives to stay informed (with the member's
+          permission).</dd>
+      </div>
+
+      <div>
+        <dt class="font-semibold">What if I have trouble using the phone?</dt>
+        <dd class="mt-1">We offer orientation sessions and a simple help guide. Members can also call a volunteer for
+          step-by-step help.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="py-8 mt-8">
+    <div class="max-w-site mx-auto px-6 grid md:grid-cols-3 gap-6">
+      <div>
+        <img src="logo.jpg" alt="Circle60 logo" class="h-12 w-12 rounded-full inline-block" />
+        <p class="mt-3 text-sm">Circle60 — social connection for elders. Join our WhatsApp group to start.</p>
+      </div>
+
+      <div>
+        <h4 class="font-semibold text-heading">Quick Links</h4>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="#about" class="underline text-white">About</a></li>
+          <li><a href="#register" class="underline text-white">Join</a></li>
+          <li><a href="#gallery" class="underline text-whitek">Gallery</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-semibold text-heading">Contact</h4>
+        <p class="mt-3 text-sm">Email: <a href="mailto:contactcircle60@gmail.com.com"
+            class="underline link-highlight">contactcircle60@gmail.com</a></p>
+        <p class="mt-1 text-sm">Phone: <a class="underline text-white" href="tel:+2347018860743">+2347018860743</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-6 text-center text-sm" style="color: rgba(255,255,255,0.85);">© 2025 Circle60. All rights reserved.
+    </div>
+    <a id="back-to-top" href="#hero" class="sr-only">Back to top</a>
+  </footer>
+
+  <!-- ========== FLOATING WHATSAPP BUTTON ========== -->
+  <div id="floating-whatsapp" class="fixed right-5 bottom-5 z-50">
+    <a id="floating-whatsapp-link" href="https://chat.whatsapp.com/HrweJarZV0DByXk2sgQgSj" target="_blank"
+      rel="noopener" aria-label="Join Circle60 on WhatsApp"
+      class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary text-brand-dark shadow-lg focus-ring"
+      title="Join on WhatsApp">
+      <!-- WhatsApp svg (white on dark background changed by CSS) -->
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden>
+        <path
+          d="M20.52 3.48A11.94 11.94 0 0012 0C5.373 0 .02 5.353.02 12c0 2.112.55 4.197 1.597 6.006L0 24l6.225-1.615A11.94 11.94 0 0012 24c6.627 0 11.98-5.353 11.98-12 0-3.212-1.25-6.206-3.46-8.52zM12 21.6c-.94 0-1.87-.155-2.74-.463l-.197-.07-3.687.957.995-3.64-.128-.238A9.6 9.6 0 012.4 12c0-5.29 4.31-9.6 9.6-9.6 5.29 0 9.6 4.31 9.6 9.6 0 5.29-4.31 9.6-9.6 9.6z"
+          fill="#fff" />
+        <path
+          d="M17.7 14.7c-.2-.1-1.2-.6-1.4-.7-.3-.1-.6-.2-.9.2-.3.4-1.1 1.3-1.3 1.5-.3.2-.6.3-.9.1-.3-.1-1.3-.4-2.5-1.6-1-1-1.7-2.1-1.9-2.4-.2-.3-.02-.5.12-.7.13-.18.3-.45.44-.66.14-.2.2-.34.3-.5.1-.16.06-.28-.01-.38-.07-.1-.6-1.4-.82-1.8-.22-.4-.43-.35-.6-.36h-.5c-.2 0-.5.08-.77.35-.27.27-1 .92-1 .99s-.1 1.3.9 3.1c1 1.8 2.6 3 4.6 3.9.58.26 1.06.42 1.45.54.61.19 1.2.16 1.65.09.5-.07 1.45-.57 1.66-1.16.2-.58.2-1.04.12-1.15-.08-.12-.25-.18-.45-.28z"
+          fill="#fff" />
+      </svg>
+    </a>
+  </div>
+
+  <!-- ========== MAIN JAVASCRIPT (existing logic preserved) ========== -->
+  <script>
+    /* ---------- Configuration (updated for WhatsApp) ---------- */
+    const CONFIG = {
+      WHATSAPP_ADMIN: "2347018860743", // Admin WhatsApp number
+      WHATSAPP_GROUP: "https://chat.whatsapp.com/LD0kiHykmgFI2LpwfMJ06E",
+      REDIRECT_DELAY_MS: 2000,
+      TOAST_DURATION_MS: 4500,
+      MINIMUM_AGE: 50,
+      MAXIMUM_AGE: 90,
+    };
+
+    /* ========= UTILS ========= */
+    const $ = (selector, ctx = document) => ctx.querySelector(selector);
+    const $$ = (selector, ctx = document) =>
+      Array.prototype.slice.call(ctx.querySelectorAll(selector));
+    const noop = () => { };
+    const supportsPassive = (() => {
+      let passiveSupported = false;
+      try {
+        const options = {
+          get passive() {
+            passiveSupported = true;
+            return false;
+          },
+        };
+        window.addEventListener("test", null, options);
+        window.removeEventListener("test", null, options);
+      } catch (err) {
+        passiveSupported = false;
+      }
+      return passiveSupported;
+    })();
+
+    /* Small helper to create elements quickly */
+    function el(tag, attrs = {}, children = []) {
+      const node = document.createElement(tag);
+      Object.keys(attrs).forEach((k) => {
+        if (k === "class") node.className = attrs[k];
+        else if (k === "text") node.textContent = attrs[k];
+        else if (k === "html") node.innerHTML = attrs[k];
+        else node.setAttribute(k, attrs[k]);
+      });
+      (Array.isArray(children) ? children : [children]).forEach((c) => {
+        if (!c) return;
+        if (typeof c === "string") node.appendChild(document.createTextNode(c));
+        else node.appendChild(c);
+      });
+      return node;
+    }
+
+    /* Debounce helper */
+    function debounce(fn, wait = 100) {
+      let t = null;
+      return (...args) => {
+        clearTimeout(t);
+        t = setTimeout(() => fn.apply(this, args), wait);
+      };
+    }
+
+    /* Throttle helper */
+    function throttle(fn, wait = 100) {
+      let last = 0;
+      return (...args) => {
+        const now = Date.now();
+        if (now - last >= wait) {
+          last = now;
+          fn.apply(this, args);
+        }
+      };
+    }
+
+    /* Simple phone normalization (very permissive — adjust for region) */
+    function normalizePhone(p) {
+      if (!p) return "";
+      let s = String(p).trim();
+      // Remove spaces, parentheses, dashes
+      s = s.replace(/[()\s-]+/g, "");
+      // Ensure + prefix for international if present
+      return s;
+    }
+
+    /* Simple email validator (not RFC-perfect) */
+    function isEmail(email) {
+      if (!email) return false;
+      const re =
+        /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i;
+      return re.test(String(email).toLowerCase());
+    }
+
+    /* Integer check */
+    function isInteger(val) {
+      return Number.isInteger(Number(val));
+    }
+
+    /* Check for reduced motion preference */
+    const PREFERS_REDUCED_MOTION = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    /* ========= TOAST SYSTEM ========= */
+    const Toast = (function () {
+      let container = null;
+
+      function ensureContainer() {
+        if (!container) {
+          container = el("div", {
+            id: "toast-container",
+            class:
+              "fixed bottom-6 right-6 max-w-xs w-full z-60 flex flex-col gap-3 items-end",
+          });
+          document.body.appendChild(container);
+        }
+        return container;
+      }
+
+      function createToast(message, options = {}) {
+        options = Object.assign(
+          {
+            duration: CONFIG.TOAST_DURATION_MS,
+            type: "info", // info | success | error | warn
+            ariaLive: "polite",
+          },
+          options
+        );
+        const cont = ensureContainer();
+        const toast = el(
+          "div",
+          {
+            role: "status",
+            "aria-live": options.ariaLive,
+            class:
+              "w-full p-3 rounded-lg shadow-md text-sm font-medium pointer-events-auto flex items-start gap-3 card",
+            style: "max-width:320px",
+          },
+          []
+        );
+
+        // styles by type (Tailwind classes)
+        const typeMap = {
+          info: "bg-white text-gray-800",
+          success: "bg-white text-[color:var(--brand-dark)]",
+          error: "bg-white text-red-900",
+          warn: "bg-white text-[color:var(--brand-dark)]",
+        };
+        toast.classList.add(...(typeMap[options.type] || typeMap.info).split(" "));
+
+        const icon = el(
+          "span",
+          { class: "flex-shrink-0" },
+          [
+            el("svg", {
+              class: "w-6 h-6",
+              viewBox: "0 0 24 24",
+              fill: "none",
+              xmlns: "http://www.w3.org/2000/svg",
+            }),
+          ]
+        );
+
+        // Simple icons inline (small)
+        const iconSvg = {
+          success:
+            '<path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+          error:
+            '<path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+          info:
+            '<path d="M12 2v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="17" r="1" fill="currentColor"/>',
+          warn:
+            '<path d="M10.29 3.86L1.82 18a1.5 1.5 0 001.29 2.25h16.78a1.5 1.5 0 001.29-2.25L13.71 3.86a1.5 1.5 0 00-2.42 0z" stroke="currentColor" stroke-width="0"/>',
+        };
+
+        const svg = toast.querySelector("svg");
+        if (svg) {
+          svg.innerHTML = iconSvg[options.type] || iconSvg.info;
+          svg.setAttribute("aria-hidden", "true");
+        }
+
+        const content = el(
+          "div",
+          { class: "flex-1 text-left text-sm" },
+          [el("div", { class: "block" }, options.title ? options.title : ""), el("div", { class: "mt-1" }, message)]
+        );
+
+        const btnClose = el(
+          "button",
+          {
+            class:
+              "ml-2 inline-flex items-center justify-center rounded-md focus-ring p-1",
+            "aria-label": "Dismiss notification",
+            title: "Dismiss",
+          },
+          [
+            el("svg", {
+              class: "w-4 h-4",
+              viewBox: "0 0 24 24",
+              fill: "none",
+              xmlns: "http://www.w3.org/2000/svg",
+            }),
+          ]
+        );
+        btnClose.querySelector("svg").innerHTML =
+          '<path d="M6 18L18 6M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>';
+
+        btnClose.addEventListener("click", () => {
+          removeToast(toast);
+        });
+
+        toast.appendChild(content);
+        toast.appendChild(btnClose);
+        cont.appendChild(toast);
+
+        // entrance animation
+        if (!PREFERS_REDUCED_MOTION) {
+          toast.style.transform = "translateY(10px)";
+          toast.style.opacity = "0";
+          requestAnimationFrame(() => {
+            toast.style.transition = "all 320ms cubic-bezier(.2,.8,.2,1)";
+            toast.style.transform = "translateY(0)";
+            toast.style.opacity = "1";
+          });
+        }
+
+        const to = setTimeout(() => {
+          removeToast(toast);
+        }, options.duration);
+
+        toast.dataset._timeout = to;
+        return toast;
+      }
+
+      function removeToast(toast) {
+        if (!toast) return;
+        clearTimeout(toast.dataset._timeout);
+        if (!PREFERS_REDUCED_MOTION) {
+          toast.style.transition = "all 240ms ease";
+          toast.style.opacity = "0";
+          toast.style.transform = "translateY(8px)";
+          setTimeout(() => {
+            toast.remove();
+          }, 250);
+        } else {
+          toast.remove();
+        }
+      }
+
+      return {
+        show: (msg, opts) => createToast(msg, opts),
+        success: (msg, opts = {}) =>
+          createToast(msg, Object.assign({ type: "success" }, opts)),
+        error: (msg, opts = {}) =>
+          createToast(msg, Object.assign({ type: "error" }, opts)),
+        info: (msg, opts = {}) => createToast(msg, Object.assign({ type: "info" }, opts)),
+        warn: (msg, opts = {}) => createToast(msg, Object.assign({ type: "warn" }, opts)),
+      };
+    })();
+
+    /* ========= NAVBAR / SCROLL ========= */
+    (function navbarAndScroll() {
+      const header = $("#site-header");
+      const mobileToggle = $("#mobile-toggle");
+      const mobileNav = $("#mobile-nav");
+
+      // Focus management for mobile nav (trap focus)
+      let lastFocused = null;
+      function openMobileNav() {
+        if (!mobileNav) return;
+        mobileNav.classList.remove("hidden");
+        mobileToggle.setAttribute("aria-expanded", "true");
+        lastFocused = document.activeElement;
+        // focus first link
+        const first = mobileNav.querySelector("a");
+        if (first) first.focus();
+        document.body.style.overflow = "hidden"; // prevent background scroll
+      }
+      function closeMobileNav() {
+        if (!mobileNav) return;
+        mobileNav.classList.add("hidden");
+        mobileToggle.setAttribute("aria-expanded", "false");
+        if (lastFocused) lastFocused.focus();
+        document.body.style.overflow = ""; // restore
+      }
+      if (mobileToggle) {
+        mobileToggle.addEventListener("click", () => {
+          if (!mobileNav) return;
+          if (mobileNav.classList.contains("hidden")) openMobileNav();
+          else closeMobileNav();
+        });
+      }
+
+      // Close mobile nav on link click
+      if (mobileNav) {
+        mobileNav.addEventListener("click", (e) => {
+          if (e.target && e.target.matches("a")) {
+            closeMobileNav();
+          }
+        });
+      }
+
+      // Sticky/shrink behavior on scroll
+      const onScroll = throttle(() => {
+        const y = window.scrollY || window.pageYOffset;
+        if (y > 60) header.classList.add("compact", "shadow-lg");
+        else header.classList.remove("compact", "shadow-lg");
+      }, 120);
+
+      window.addEventListener("scroll", onScroll, supportsPassive ? { passive: true } : false);
+
+      // Smooth scroll polyfill-aware
+      $$('a[href^="#"]').forEach((a) =>
+        a.addEventListener("click", function (ev) {
+          const href = this.getAttribute("href");
+          if (!href || href === "#") return;
+          const target = document.querySelector(href);
+          if (!target) return;
+          ev.preventDefault();
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        })
+      );
+    })();
+
+    /* ========= HERO VIDEO RESPONSIVE HANDLING ========= */
+    (function heroVideoHandler() {
+      const heroVideo = $("#hero-video");
+      if (!heroVideo) return;
+
+      function disableVideoForMobile() {
+        // If screen is small, hide or pause video for reduced bandwidth
+        if (window.matchMedia("(max-width: 640px)").matches) {
+          if (!heroVideo.paused) heroVideo.pause();
+          heroVideo.style.display = "none";
+          // fallback is the poster attribute on video or background image in CSS/HTML
+        } else {
+          heroVideo.style.display = "";
+          heroVideo
+            .play()
+            .catch((e) => {
+              // autoplay policy may block video; that's ok
+              console.info("Hero video autoplay prevented", e);
+            });
+        }
+      }
+
+      // initial run
+      disableVideoForMobile();
+      // debounced on resize
+      window.addEventListener("resize", debounce(disableVideoForMobile, 250));
+    })();
+
+    /* ========= LAZY IMAGE SUPPORT (fallback) ========= */
+    (function imageLazyFallback() {
+      // Many images already use loading="lazy". For older browsers, polyfill
+      if ("loading" in HTMLImageElement.prototype) return;
+      const lazyImgs = $$('img[loading="lazy"]');
+      if (!lazyImgs.length) return;
+
+      if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const img = entry.target;
+              if (img.dataset.src) img.src = img.dataset.src;
+              obs.unobserve(img);
+            }
+          });
+        }, { rootMargin: "200px 0px" });
+
+        lazyImgs.forEach((img) => io.observe(img));
+      } else {
+        // fallback: load all after 1s delay
+        setTimeout(() => {
+          lazyImgs.forEach((img) => {
+            if (img.dataset.src) img.src = img.dataset.src;
+          });
+        }, 1000);
+      }
+    })();
+
+    /* ========= FORM VALIDATION & SUBMISSION ========= */
+    (function formHandler() {
+      // Accept either id 'registerForm' or 'circleForm'
+      const form =
+        document.getElementById("registerForm") ||
+        document.getElementById("circleForm") ||
+        document.querySelector("form");
+      const formMessage = document.getElementById("formMessage");
+
+      if (!form) {
+        console.warn("No form found to attach handler to.");
+        return;
+      }
+
+      // Find or create UI elements
+      let submitBtn = form.querySelector("button[type=submit]") || form.querySelector("#submitBtn");
+      if (!submitBtn) {
+        submitBtn = el("button", { type: "submit", class: "btn-primary px-4 py-2 rounded-md" }, "Submit");
+        form.appendChild(submitBtn);
+      }
+
+      // Inline error container (per field)
+      function setFieldError(field, msg) {
+        if (!field) return;
+        // find or create sibling .field-error
+        let wrapper = field.closest("label") || field.parentElement;
+        if (!wrapper) wrapper = field.parentElement;
+        let err = wrapper.querySelector(".field-error");
+        if (!err) {
+          err = el("div", { class: "field-error mt-1 text-sm text-red-600" });
+          wrapper.appendChild(err);
+        }
+        err.textContent = msg || "";
+        if (msg) field.setAttribute("aria-invalid", "true");
+        else field.removeAttribute("aria-invalid");
+        return err;
+      }
+
+      function clearFieldError(field) {
+        setFieldError(field, "");
+      }
+
+      /* Validation rules:
+         - name: required, min 2 chars
+         - age: required, integer, between CONFIG.MINIMUM_AGE and CONFIG.MAXIMUM_AGE
+         - phone: required, normalized, min 7 digits
+         - location: required
+      */
+      function validateForm(formEl) {
+        const data = new FormData(formEl);
+        const errors = {};
+
+        const name = (data.get("name") || "").trim();
+        if (!name || name.length < 2) errors.name = "Please enter your full name";
+
+        const ageRaw = data.get("age");
+        const age = ageRaw == null ? "" : String(ageRaw).trim();
+        if (!age) errors.age = "Please enter your age";
+        else if (!isInteger(age)) errors.age = "Please enter a valid age";
+        else {
+          const ageNum = Number(age);
+          if (ageNum < CONFIG.MINIMUM_AGE || ageNum > CONFIG.MAXIMUM_AGE) {
+            errors.age = `Age must be between ${CONFIG.MINIMUM_AGE} and ${CONFIG.MAXIMUM_AGE}`;
+          }
+        }
+
+        const phoneRaw = (data.get("phone") || "").trim();
+        const phone = normalizePhone(phoneRaw);
+        // naive phone digit count
+        const digits = phone.replace(/\D/g, "");
+        if (!phone || digits.length < 7) errors.phone = "Please enter a valid phone number";
+
+        const location = (data.get("location") || "").trim();
+        if (!location) errors.location = "Please enter your city or location";
+
+        // optional email field (if present)
+        if (data.has("email")) {
+          const em = (data.get("email") || "").trim();
+          if (em && !isEmail(em)) errors.email = "Please enter a valid email address";
+        }
+
+        return { valid: Object.keys(errors).length === 0, errors, values: data };
+      }
+
+      // Small inline loader helper (add spinner)
+      function showButtonLoader(btn) {
+        if (!btn) return;
+        btn.disabled = true;
+        btn.dataset.originalText = btn.innerHTML;
+        btn.innerHTML =
+          '<span class="inline-flex items-center gap-2"><svg class="w-5 h-5 animate-spin" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" stroke-opacity="0.25"/><path d="M22 12a10 10 0 00-10-10" stroke="currentColor" stroke-width="3" /></svg>Sending…</span>';
+      }
+      function hideButtonLoader(btn) {
+        if (!btn) return;
+        btn.disabled = false;
+        if (btn.dataset.originalText) btn.innerHTML = btn.dataset.originalText;
+      }
+
+      // Render errors on form fields
+      function showValidationErrors(formEl, errors) {
+        // clear previous
+        formEl.querySelectorAll(".field-error").forEach((n) => n.remove());
+        Object.keys(errors).forEach((k) => {
+          const field = formEl.querySelector(`[name="${k}"]`);
+          if (field) setFieldError(field, errors[k]);
+        });
+        // focus first error
+        const firstErrorField = Object.keys(errors)[0];
+        const elField = formEl.querySelector(`[name="${firstErrorField}"]`);
+        if (elField) {
+          elField.focus();
+          elField.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      }
+
+      // Serialize form to plain object
+      function formDataToJSON(formEl) {
+        const fd = new FormData(formEl);
+        const obj = {};
+        fd.forEach((v, k) => {
+          obj[k] = v;
+        });
+        return obj;
+      }
+
+      // Helper: convert message to safe WhatsApp format
+      function encodeMessage(payload) {
+        return encodeURIComponent(
+          `New Circle60 Registration:\n\n` +
+          `Name: ${payload.name}\n` +
+          `Age: ${payload.age}\n` +
+          `City: ${payload.location}\n` +
+          `Phone: ${payload.phone}`
+        );
+      }
+
+      function sendToWhatsApp(payload) {
+        const message = encodeMessage(payload);
+        const waURL = `https://wa.me/${CONFIG.WHATSAPP_ADMIN}?text=${message}`;
+        window.open(waURL, "_blank");
+      }
+
+      // Submit handler
+      async function handleSubmit(ev) {
+        ev.preventDefault();
+        const { valid, errors, values } = validateForm(form);
+        if (!valid) {
+          showValidationErrors(form, errors);
+          Toast.error("Please correct the highlighted fields.");
+          return;
+        }
+        // Show loader
+        showButtonLoader(submitBtn);
+
+        const payload = formDataToJSON(form);
+
+        // Show simple message while redirecting
+        if (formMessage) {
+          formMessage.classList.remove("hidden");
+        }
+
+        Toast.success("Redirecting to WhatsApp Admin...");
+
+        // Send info to your WhatsApp number
+        sendToWhatsApp(payload);
+
+        // Redirect to group after delay
+        setTimeout(() => {
+          window.location.href = CONFIG.WHATSAPP_GROUP;
+        }, CONFIG.REDIRECT_DELAY_MS);
+
+        // Reset form
+        form.reset();
+
+        // Restore button (though page might redirect away)
+        hideButtonLoader(submitBtn);
+      }
+
+      // attach
+      form.addEventListener("submit", handleSubmit);
+
+      // small convenience: clear field error on input
+      ["input", "change"].forEach((evt) =>
+        form.addEventListener(
+          evt,
+          (e) => {
+            if (e.target && e.target.name) clearFieldError(e.target);
+          },
+          true
+        )
+      );
+
+      // expose for debugging
+      form._validate = () => validateForm(form);
+    })();
+
+    /* ========= FLOATING WHATSAPP BUTTON (subtle animation + keyboard support) ========= */
+    (function floatingWhatsApp() {
+      const floatLink = $("#floating-whatsapp-link");
+      if (!floatLink) return;
+
+      // gently pulse every few seconds (but respect reduced-motion)
+      if (!PREFERS_REDUCED_MOTION) {
+        setInterval(() => {
+          floatLink.classList.add("scale-105", "transition-transform");
+          setTimeout(() => {
+            floatLink.classList.remove("scale-105");
+          }, 400);
+        }, 3500);
+      }
+
+      // keyboard support
+      floatLink.addEventListener("keyup", (e) => {
+        if (e.key === "Enter" || e.key === " ") floatLink.click();
+      });
+    })();
+
+    /* ========= OPTIONAL: Service Worker registration (non-blocking) ========= */
+    (function tryRegisterSW() {
+      if (!("serviceWorker" in navigator)) return;
+      // register a lightweight service worker if present at /sw.js
+      navigator.serviceWorker
+        .register("/sw.js")
+        .then((reg) => {
+          // registration succeeded; non-critical
+          console.log("ServiceWorker registered:", reg.scope);
+        })
+        .catch((err) => {
+          // not critical
+          console.info("ServiceWorker not registered", err);
+        });
+    })();
+
+    /* ========= FINAL: Accessibility small improvements ========= */
+    (function accessibilityHelpers() {
+      // Add "skip to content" link for keyboard users if not present
+      if (!$("#skip-link")) {
+        const skip = el(
+          "a",
+          {
+            id: "skip-link",
+            href: "#hero",
+            class:
+              "sr-only focus:not-sr-only fixed left-4 top-4 bg-white text-brand-dark px-3 py-2 rounded-md border border-gray-200 z-60",
+          },
+          "Skip to main content"
+        );
+        document.body.prepend(skip);
+      }
+    })();
+  </script>
+
+  <!-- End of body -->
+</body>
+
+</html>
